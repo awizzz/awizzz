@@ -1,4 +1,4 @@
-I make Windows tools, Minecraft plugins and the occasional Discord bot. These days it's mostly Nebula.
+I make Windows tools, Minecraft plugins and the occasional Discord bot. These days it's mostly Shelduck.
 
 <a href="https://github.com/awizzz/nebula-terminal">
   <img src="https://github.com/awizzz/nebula-terminal/raw/main/docs/images/social-preview.png" alt="Nebula Terminal: Linux commands, right on Windows" width="100%">
