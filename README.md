@@ -1,21 +1,38 @@
-I make Windows tools, Minecraft plugins and the occasional Discord bot. These days it's mostly Shelduck.
+I make Windows tools, Minecraft plugins and the occasional Discord bot. These days it's mostly [Shelduck](https://shelduck.awizz.space).
 
-<a href="https://github.com/awizzz/nebula-terminal">
-  <img src="https://github.com/awizzz/nebula-terminal/raw/main/docs/images/social-preview.png" alt="Nebula Terminal: Linux commands, right on Windows" width="100%">
-</a>
+<p>
+  <a href="https://shelduck.awizz.space">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/awizzz/awizzz/main/img/shelduck-dark.png">
+      <img src="https://raw.githubusercontent.com/awizzz/awizzz/main/img/shelduck-light.png" alt="Shelduck with two panes open, running git status, grep and tree" width="100%">
+    </picture>
+  </a>
+</p>
 
-A terminal for Windows where `ls`, `grep`, `sed` and `awk` behave like they do on Linux. It has its own interpreter, and runs PowerShell, cmd, Git Bash, WSL and SSH next to it in tabs and split panes. Rust and TypeScript, on Tauri.
+A terminal where `ls`, `grep`, `sed` and `awk` work on Windows, without WSL. It runs on Linux and macOS too. Rust and TypeScript, on Tauri.
 
-**[Download](https://nebula.awizz.space)** · [Source](https://github.com/awizzz/nebula-terminal) · [Changelog](https://github.com/awizzz/nebula-terminal/blob/main/CHANGELOG.md)
+```powershell
+winget install Awizz.Shelduck
+```
 
-### Other stuff
+[Other downloads](https://github.com/awizzz/shelduck/releases/latest) · [Source](https://github.com/awizzz/shelduck) · [Changelog](https://github.com/awizzz/shelduck/blob/main/CHANGELOG.md)
 
-- [**Posolya**](https://github.com/awizzz/Posolya): a medication app in React Native. Look up a drug, scan the box, keep track of your doses. In French.
-- [**lobby-selector**](https://github.com/awizzz/lobby-selector): server selector menu for Spigot and Paper networks.
-- [**SkinManager**](https://github.com/awizzz/SkinManager): fetches skins from the Mojang API and applies them on its own.
-- [**BedrockTabList**](https://github.com/awizzz/BedrockTabList): shows in the tab list who's on Bedrock and who's on Java.
-- [**LiquidGlassCord**](https://github.com/awizzz/LiquidGlassCord): an Apple-style liquid glass theme for BetterDiscord.
+### Discord
 
-Mostly Rust, TypeScript and Java. Python and PowerShell for everything else.
+[Naeris](https://naerisbot.fr) is a bot for moderation, tickets, levels and giveaways, set up from a web dashboard.<br>
+[LiquidGlassCord](https://github.com/awizzz/LiquidGlassCord) is a dark glass theme for BetterDiscord.
 
-[awizz.pro@proton.me](mailto:awizz.pro@proton.me) · [Discord](https://discord.gg/awizzzoff)
+### Minecraft
+
+[lobby-selector](https://github.com/awizzz/lobby-selector) puts your BungeeCord servers in a compass menu.<br>
+[SkinManager](https://github.com/awizzz/SkinManager) gives players their skin back on offline-mode servers.<br>
+[BedrockTabList](https://github.com/awizzz/BedrockTabList) shows who's on Bedrock and who's on Java.
+
+### Other
+
+[WinGlass](https://github.com/awizzz/WinGlass) is my fork of [Ayoub-Yone's dock](https://github.com/Ayoub-Yone/WinGlass) for Windows, with a widget that watches a Linux server.<br>
+[Posolya](https://github.com/awizzz/Posolya) is a mobile app, in French, to look up a medication, scan its box and get reminded to take it.
+
+<br>
+
+awizz.pro@proton.me
